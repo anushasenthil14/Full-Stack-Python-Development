@@ -1,0 +1,6 @@
+{
+  "name": "Anusha Senthil Portfolio",
+  "description": "Full Stack Python & Cybersecurity Developer Portfolio showcasing network sniffer, phishing learner, network intrusion detection system (NIDS), AI startup validator, and government scheme match applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
